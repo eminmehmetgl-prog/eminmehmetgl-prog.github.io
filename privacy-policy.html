@@ -1,0 +1,672 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index, follow">
+  <title>Privacy Policy / Gizlilik Politikası — Brick &amp; Counter | BIG IF Studios</title>
+  <style>
+    :root {
+      --bg: #f9f7f3;
+      --surface: #ffffff;
+      --text: #1c1e21;
+      --muted: #575b5f;
+      --accent: #1a73e8;
+      --accent-soft: #eef4fe;
+      --border: #e5e1d8;
+      --radius: 12px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.68;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+
+    .lang-toggle-input {
+      position: absolute;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .lang-bar {
+      display: flex;
+      justify-content: flex-end;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .lang-btn {
+      cursor: pointer;
+      user-select: none;
+      padding: 8px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .lang-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    #lang-en:checked ~ .lang-bar label[for="lang-en"],
+    #lang-tr:checked ~ .lang-bar label[for="lang-tr"] {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .lang-panel {
+      display: none;
+    }
+
+    #lang-en:checked ~ .card .panel-en,
+    #lang-tr:checked ~ .card .panel-tr {
+      display: block;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 40px 36px;
+      box-shadow: 0 4px 20px rgba(28, 30, 33, 0.04);
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 24px;
+      margin-bottom: 28px;
+    }
+
+    .studio-tag {
+      display: inline-block;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 4px 10px;
+      border-radius: 6px;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 2rem;
+      line-height: 1.25;
+      color: var(--text);
+    }
+
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .meta code {
+      background: #f1f3f4;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.88em;
+      color: var(--text);
+    }
+
+    .summary-box {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      border-radius: 0 8px 8px 0;
+      padding: 16px 20px;
+      margin: 0 0 28px;
+      font-size: 0.95rem;
+    }
+
+    .summary-box strong {
+      display: block;
+      margin-bottom: 6px;
+      color: var(--text);
+    }
+
+    h2 {
+      margin: 32px 0 12px;
+      font-size: 1.32rem;
+      line-height: 1.35;
+      color: var(--text);
+      padding-top: 8px;
+      border-top: 1px solid #f0ede6;
+    }
+
+    h2:first-of-type {
+      border-top: none;
+      padding-top: 0;
+    }
+
+    h3 {
+      margin: 20px 0 8px;
+      font-size: 1.05rem;
+      color: var(--text);
+    }
+
+    p {
+      margin: 0 0 14px;
+    }
+
+    ul {
+      margin: 0 0 16px;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover,
+    a:focus {
+      text-decoration: underline;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin: 16px 0 20px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+      text-align: left;
+    }
+
+    th,
+    td {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: #f7f5f0;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    .contact-box {
+      background: #f7f5f0;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 18px 20px;
+      margin-top: 16px;
+    }
+
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        padding: 18px 12px 44px;
+      }
+      .card {
+        padding: 24px 18px;
+      }
+      h1 {
+        font-size: 1.6rem;
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+      }
+      .lang-bar {
+        display: none;
+      }
+      .lang-panel {
+        display: block;
+      }
+      .panel-tr {
+        margin-top: 40px;
+        padding-top: 32px;
+        border-top: 2px solid var(--border);
+      }
+      .card {
+        border: none;
+        box-shadow: none;
+        padding: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <input class="lang-toggle-input" type="radio" name="policy-lang" id="lang-en" checked>
+    <input class="lang-toggle-input" type="radio" name="policy-lang" id="lang-tr">
+
+    <nav class="lang-bar" aria-label="Language selection">
+      <label class="lang-btn" for="lang-en">English</label>
+      <label class="lang-btn" for="lang-tr">Türkçe</label>
+    </nav>
+
+    <article class="card">
+      <!-- ==================== ENGLISH ==================== -->
+      <section class="lang-panel panel-en" lang="en" id="en">
+        <header>
+          <span class="studio-tag">BIG IF Studios</span>
+          <h1>Privacy Policy for Brick &amp; Counter</h1>
+          <p class="meta">
+            <strong>Application:</strong> Brick &amp; Counter &middot;
+            <strong>Package Name:</strong> <code>com.bigifstudios.brickandcounter</code><br>
+            <strong>Effective Date &amp; Last Updated:</strong> December 28, 2026
+          </p>
+        </header>
+
+        <section class="summary-box" aria-label="Plain-Language Summary">
+          <strong>In Plain English</strong>
+          BIG IF Studios built <em>Brick &amp; Counter</em> to be a calm, respectful indie game. We do not ask you to create an account, we do not run our own tracking servers, and your game progress stays saved locally on your device. We use Google AdMob solely for optional rewarded videos (governed by Google's User Messaging Platform consent dialog where required) and Google Play Billing for optional in-app purchases.
+        </section>
+
+        <h2>1. Who We Are &amp; Scope of This Policy</h2>
+        <p>
+          This Privacy Policy explains how <strong>BIG IF Studios</strong> ("we," "us," or "our") handles information when you download and play the mobile game <strong>Brick &amp; Counter</strong> (Android package <code>com.bigifstudios.brickandcounter</code>) on Google Play.
+        </p>
+        <p>
+          By installing or playing <em>Brick &amp; Counter</em>, you acknowledge the data practices described below. Because this policy is linked from Google Play and our in-app consent prompts, this webpage itself is a static document and does not host advertising tags or third-party tracking scripts.
+        </p>
+
+        <h2>2. Information We Do Not Collect Directly</h2>
+        <p>
+          <em>Brick &amp; Counter</em> does not require user registration, login, or a studio account. BIG IF Studios does <strong>not</strong> directly collect or store:
+        </p>
+        <ul>
+          <li>Your real name, home address, phone number, or government-issued identifiers;</li>
+          <li>Credit card numbers, bank account numbers, or payment credentials;</li>
+          <li>Precise GPS location, contacts, photos, camera feeds, or microphone audio;</li>
+          <li>Your local gameplay save files (which remain stored on your device unless backed up by your own Android or Google system backup settings).</li>
+        </ul>
+        <p>
+          <strong>Voluntary Support Communications:</strong> If you choose to email us at <a href="mailto:bigifstudiosofficial@gmail.com">bigifstudiosofficial@gmail.com</a> for player support or privacy inquiries, we will receive your email address and any details you include in your message. We use that information solely to respond to and resolve your request, and we delete support correspondence once it is no longer reasonably needed.
+        </p>
+
+        <h2>3. Information Processed Automatically by Third-Party SDKs</h2>
+        <p>
+          To provide optional rewarded video ads, manage privacy consent, process optional in-app purchases, and keep the app stable, <em>Brick &amp; Counter</em> integrates official Google SDKs (Google Mobile Ads / AdMob SDK, Google User Messaging Platform [UMP] SDK, and Google Play Billing Library). These services may automatically collect and share certain technical data, encrypted in transit using Transport Layer Security (TLS):
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Data Category</th>
+                <th>Examples of Technical Data</th>
+                <th>Purpose of Processing</th>
+                <th>Third-Party Service</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Approximate Location</strong></td>
+                <td>Device IP address used to infer general geographic region (country/city level)</td>
+                <td>Ad serving, consent jurisdiction detection, analytics, fraud prevention</td>
+                <td>Google AdMob &amp; Google UMP SDK</td>
+              </tr>
+              <tr>
+                <td><strong>App Activity &amp; Interactions</strong></td>
+                <td>App launches, ad impressions, taps, and rewarded video completions</td>
+                <td>Advertising measurement, reward delivery, fraud &amp; invalid traffic prevention</td>
+                <td>Google AdMob</td>
+              </tr>
+              <tr>
+                <td><strong>App Info &amp; Diagnostics</strong></td>
+                <td>Crash logs, ANR diagnostics, app launch time, hang rate, energy usage, basic device model &amp; OS version</td>
+                <td>App stability, bug fixing, SDK performance, security</td>
+                <td>Google Play &amp; Google Mobile Ads SDK</td>
+              </tr>
+              <tr>
+                <td><strong>Device or Other Identifiers</strong></td>
+                <td>Android Advertising ID (where permitted by user settings/consent) and App Set ID</td>
+                <td>Advertising (Advertising ID only); non-advertising analytics and fraud prevention (App Set ID)</td>
+                <td>Google AdMob / Google Play Services</td>
+              </tr>
+              <tr>
+                <td><strong>Purchase &amp; Entitlement Records</strong></td>
+                <td>Order confirmation tokens, product IDs, and purchase status (no card/bank data)</td>
+                <td>Delivering and restoring optional in-app supporter packs</td>
+                <td>Google Play Billing</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>
+          <strong>App Set ID Commitment:</strong> In accordance with Google Play policies, BIG IF Studios never links the Android App Set ID to persistent device identifiers or personal data for advertising personalization or ad measurement.
+        </p>
+
+        <h2>4. Advertising (Google AdMob) &amp; Your Ad Controls</h2>
+        <p>
+          <em>Brick &amp; Counter</em> contains <strong>no forced interstitial advertisements</strong>. We use <strong>Google AdMob</strong> (provided by Google LLC) to offer optional rewarded video ads that you explicitly choose to watch. Depending on your region, age eligibility, device settings, and consent selections, AdMob may serve personalized or non-personalized ads.
+        </p>
+        <p>
+          To learn more about how Google collects and uses data from partner apps and how you can control ad personalization, please review:
+        </p>
+        <ul>
+          <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+          <li><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google Uses Information from Sites or Apps That Use Our Services</a></li>
+          <li><a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google Advertising Technologies &amp; Controls</a></li>
+          <li><a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">Google My Ad Center</a> (manage Google account ad personalization)</li>
+          <li><a href="https://www.aboutads.info/" target="_blank" rel="noopener noreferrer">Digital Advertising Alliance (DAA) Ad Choices</a></li>
+        </ul>
+        <h3>Resetting or Deleting Your Android Advertising ID</h3>
+        <p>
+          You can reset or completely delete your Advertising ID at any time in your Android device settings: open <strong>Settings &rarr; Privacy &rarr; Ads</strong> (or <strong>Settings &rarr; Google &rarr; Ads</strong> on some devices) and select <strong>Reset advertising ID</strong> or <strong>Delete advertising ID</strong>.
+        </p>
+
+        <h2>5. Consent Management (Google UMP SDK — EEA, UK, Switzerland &amp; US States)</h2>
+        <p>
+          For players in the European Economic Area (EEA), the United Kingdom, Switzerland, and applicable U.S. states, <em>Brick &amp; Counter</em> integrates Google's <strong>User Messaging Platform (UMP) SDK</strong> (Google's Consent Management Platform, registered under the IAB Europe Transparency &amp; Consent Framework as CMP ID #300).
+        </p>
+        <ul>
+          <li><strong>Consent Before Ad Requests:</strong> Where legally required, the app waits until you make a privacy choice in the UMP dialog before requesting ads from AdMob.</li>
+          <li><strong>Change or Withdraw Consent Anytime:</strong> You can review, modify, or withdraw your consent at any time directly inside <em>Brick &amp; Counter</em> by opening the in-game <strong>Settings</strong> menu and selecting <strong>Privacy and cookie settings</strong>. Withdrawing consent does not affect the lawfulness of processing performed prior to withdrawal.</li>
+        </ul>
+
+        <h2>6. In-App Purchases (Google Play Billing)</h2>
+        <p>
+          <em>Brick &amp; Counter</em> offers optional in-app purchases (such as supporter packs) processed exclusively through <strong>Google Play Billing</strong> and <strong>Google Payments</strong>. BIG IF Studios never receives, views, or stores your payment card, bank account, or billing address details. We receive only anonymous purchase verification tokens from Google Play to unlock your digital items.
+        </p>
+        <p>
+          Payment processing is governed by the <a href="https://payments.google.com/legaldocument?family=0.privacynotice&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Payments Privacy Notice</a> and the <a href="https://play.google.com/intl/en_us/about/play-terms/" target="_blank" rel="noopener noreferrer">Google Play Terms of Service</a>. You can view your order history or request refunds through Google Play under <em>Payments &amp; subscriptions &rarr; Budget &amp; history</em>, or contact us at <a href="mailto:bigifstudiosofficial@gmail.com">bigifstudiosofficial@gmail.com</a> with your Google Play GPA transaction ID for assistance with item delivery.
+        </p>
+
+        <h2>7. Data Retention &amp; Deletion</h2>
+        <ul>
+          <li><strong>No In-App User Account:</strong> Because <em>Brick &amp; Counter</em> does not offer or require an app account, we do not maintain a user account database.</li>
+          <li><strong>Local Game Data:</strong> Your shop progress, unlocked models, and preferences are stored locally on your device. You can delete all local game data at any time by clearing the app's storage in Android Settings or uninstalling the game.</li>
+          <li><strong>Support Emails &amp; Deletion Requests:</strong> Any email correspondence you send to <a href="mailto:bigifstudiosofficial@gmail.com">bigifstudiosofficial@gmail.com</a> is retained only as long as necessary to address your inquiry and comply with legal obligations. You may request deletion of any personal information we hold about you at any time by emailing <a href="mailto:bigifstudiosofficial@gmail.com">bigifstudiosofficial@gmail.com</a>.</li>
+          <li><strong>Third-Party Data:</strong> Data processed by Google AdMob or Google Play is retained and anonymized according to Google's retention schedules and privacy policies.</li>
+        </ul>
+
+        <h2>8. Regional Privacy Rights</h2>
+
+        <h3>European Economic Area (EEA), United Kingdom &amp; Switzerland (GDPR / UK GDPR / FADP)</h3>
+        <p>
+          Where European, UK, or Swiss data protection laws apply, data processing relies on: (a) your <strong>consent</strong> (for personalized advertising and non-essential ad cookies or identifiers collected via UMP); (b) <strong>performance of a contract</strong> (delivering optional in-app purchases you initiate); and (c) <strong>legitimate interests</strong> (app crash diagnostics, security, and fraud prevention).
+        </p>
+        <p>
+          You have the right to request access to, rectification of, or erasure of your personal data, to restrict or object to processing, to request data portability, to withdraw consent at any time via the in-game <strong>Privacy and cookie settings</strong> option, and to lodge a complaint with your local data protection supervisory authority (such as an EU Data Protection Authority, the UK Information Commissioner's Office [ICO], or the Swiss FDPIC).
+        </p>
+
+        <h3>United States State Privacy Rights</h3>
+        <p>
+          Residents of U.S. states with comprehensive consumer privacy laws—including California (CCPA/CPRA), Virginia (VCDPA), Colorado (CPA), Connecticut (CTDPA), Texas (TDPSA), Utah, Oregon, Montana, Iowa, Delaware, Tennessee, Indiana, Kentucky, Minnesota, Nebraska, New Hampshire, and other applicable states—may have rights to:
+        </p>
+        <ul>
+          <li>Know what categories of personal information are collected, used, or disclosed;</li>
+          <li>Request access to, correction of, or deletion of personal information we hold;</li>
+          <li>Opt out of the "sale" or "sharing" of personal information for cross-context behavioral or targeted advertising;</li>
+          <li>Exercise privacy rights free from discrimination or retaliation.</li>
+        </ul>
+        <p>
+          BIG IF Studios does not sell personal information for monetary compensation. However, allowing third-party advertising partners (Google AdMob) to serve personalized ads may qualify as "sharing" or targeted advertising under certain state privacy statutes. You may opt out at any time using the in-game privacy options prompt (where applicable), by deleting your Android Advertising ID in device settings, or through <a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">Google My Ad Center</a>.
+        </p>
+
+        <h3>Turkey (KVKK) &amp; Brazil (LGPD)</h3>
+        <p>
+          If you are located in Turkey, you have rights under Article 11 of Law No. 6698 on the Protection of Personal Data (KVKK), including learning whether your personal data is processed, requesting information, requesting correction or deletion, and objecting to adverse outcomes. If you are located in Brazil, you have rights under the Lei Geral de Proteção de Dados (LGPD), including confirmation of processing, access, correction, anonymization or deletion of unnecessary data, information on third-party sharing, and revocation of consent.
+        </p>
+
+        <h2>9. Children's Privacy</h2>
+        <p>
+          <em>Brick &amp; Counter</em> is designed for a general audience and is not directed to children under the age of 13 (or the applicable age of digital consent in your jurisdiction, such as 13–16 in the EEA/UK). We do not knowingly collect personally identifiable information from children without verifiable parental consent in compliance with the amended U.S. Children's Online Privacy Protection Act (COPPA) Rule, the UK Children's Code, GDPR, and Google Play's Families policies. Where required by platform rules or regional age-protection laws, we configure ad requests to restrict personalized advertising for users identified as minors.
+        </p>
+        <p>
+          If you are a parent or legal guardian and believe your child has provided personal information to us (for example, via a support email), please contact us immediately at <a href="mailto:bigifstudiosofficial@gmail.com">bigifstudiosofficial@gmail.com</a> so we can promptly review and delete that information.
+        </p>
+
+        <h2>10. Data Security &amp; International Transfers</h2>
+        <p>
+          All network communications initiated by Google SDKs integrated in <em>Brick &amp; Counter</em> are encrypted in transit using modern TLS (HTTPS) protocols. Because Google operates global infrastructure, technical data processed by Google AdMob, UMP, or Google Play may be transferred to and processed in countries outside your country of residence, subject to applicable transfer safeguards such as Standard Contractual Clauses and recognized adequacy frameworks.
+        </p>
+
+        <h2>11. Changes to This Privacy Policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time to reflect game updates, SDK changes, or legal requirements. When we make changes, we will revise the "Last Updated" date at the top of this page. Continued use of <em>Brick &amp; Counter</em> after an update constitutes acknowledgment of the revised policy.
+        </p>
+
+        <h2>12. Contact Us</h2>
+        <p>
+          If you have any questions about this Privacy Policy, your data rights, or <em>Brick &amp; Counter</em>, please reach out to us:
+        </p>
+        <div class="contact-box">
+          <strong>BIG IF Studios</strong><br>
+          Game: Brick &amp; Counter (<code>com.bigifstudios.brickandcounter</code>)<br>
+          Privacy &amp; Support Email: <a href="mailto:bigifstudiosofficial@gmail.com">bigifstudiosofficial@gmail.com</a><br>
+          We aim to respond to all privacy inquiries within 30 days.
+        </div>
+      </section>
+
+      <!-- ==================== TÜRKÇE ==================== -->
+      <section class="lang-panel panel-tr" lang="tr" id="tr">
+        <header>
+          <span class="studio-tag">BIG IF Studios</span>
+          <h1>Brick &amp; Counter Gizlilik Politikası</h1>
+          <p class="meta">
+            <strong>Uygulama:</strong> Brick &amp; Counter &middot;
+            <strong>Paket Adı:</strong> <code>com.bigifstudios.brickandcounter</code><br>
+            <strong>Yürürlük ve Son Güncelleme Tarihi:</strong> 28 Aralık 2026
+          </p>
+        </header>
+
+        <section class="summary-box" aria-label="Özet Bilgilendirme">
+          <strong>Kısaca Özeti</strong>
+          BIG IF Studios, <em>Brick &amp; Counter</em> oyununu sakin ve gizliliğe saygılı bir bağımsız yapım olarak geliştirdi. Sizden hesap açmanızı istemeyiz, kendi izleme sunucularımızı çalıştırmayız ve oyun ilerlemeniz cihazınızda yerel olarak saklanır. Google AdMob'u yalnızca isteğe bağlı ödüllü videolar için (gerekli bölgelerde Google Kullanıcı Mesajlaşma Platformu [UMP] onay ekranıyla birlikte), Google Play Billing'i ise isteğe bağlı uygulama içi satın alımlar için kullanırız.
+        </section>
+
+        <h2>1. Biz Kimiz ve Bu Politikanın Kapsamı</h2>
+        <p>
+          Bu Gizlilik Politikası, Google Play üzerinden <strong>Brick &amp; Counter</strong> (Android paket adı: <code>com.bigifstudios.brickandcounter</code>) mobil oyununu indirip oynadığınızda <strong>BIG IF Studios</strong> ("biz") tarafından verilerin nasıl ele alındığını açıklar.
+        </p>
+        <p>
+          <em>Brick &amp; Counter</em>'ı yükleyerek veya oynayarak aşağıda açıklanan veri uygulamaları hakkında bilgilendirildiğinizi kabul etmiş olursunuz. Bu sayfa Google Play'den ve oyun içi onay istemlerinden bağlanan statik bir belgedir; hiçbir reklam etiketi veya üçüncü taraf izleme betiği içermez.
+        </p>
+
+        <h2>2. Doğrudan Toplamadığımız Bilgiler</h2>
+        <p>
+          <em>Brick &amp; Counter</em> kullanıcı kaydı, oturum açma veya stüdyo hesabı gerektirmez. BIG IF Studios aşağıdaki verileri doğrudan <strong>toplamaz ve saklamaz</strong>:
+        </p>
+        <ul>
+          <li>Gerçek adınız, ev adresiniz, telefon numaranız veya resmî kimlik numaralarınız;</li>
+          <li>Kredi kartı numaraları, banka hesap bilgileri veya ödeme kimlik bilgileriniz;</li>
+          <li>Kesin GPS konumunuz, rehberiniz, fotoğraflarınız, kamera görüntüleriniz veya mikrofon sesiniz;</li>
+          <li>Yerel oyun kayıt dosyalarınız (kendi Android veya Google sistem yedekleme ayarlarınızla yedeklenmedikçe yalnızca cihazınızda kalır).</li>
+        </ul>
+        <p>
+          <strong>Gönüllü Destek Yazışmaları:</strong> Oyuncu desteği veya gizlilik talepleri için <a href="mailto:bigifstudiosofficial@gmail.com">bigifstudiosofficial@gmail.com</a> adresine e-posta gönderirseniz, e-posta adresiniz ve iletinizde paylaştığınız bilgiler bize ulaşır. Bu bilgileri yalnızca talebinizi yanıtlamak ve çözmek amacıyla kullanır, artık makul ölçüde gerekmediğinde sileriz.
+        </p>
+
+        <h2>3. Üçüncü Taraf SDK'lar Tarafından Otomatik İşlenen Teknik Veriler</h2>
+        <p>
+          İsteğe bağlı ödüllü video reklamları sunmak, gizlilik onaylarını yönetmek, isteğe bağlı uygulama içi satın alımları işlemek ve uygulama kararlılığını korumak için <em>Brick &amp; Counter</em> resmî Google SDK'larını (Google Mobile Ads / AdMob SDK, Google User Messaging Platform [UMP] SDK ve Google Play Billing Library) entegre eder. Bu hizmetler, aktarım sırasında TLS (HTTPS) ile şifrelenmiş belirli teknik verileri otomatik olarak toplayabilir ve paylaşabilir:
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Veri Kategorisi</th>
+                <th>Teknik Veri Örnekleri</th>
+                <th>İşleme Amacı</th>
+                <th>Üçüncü Taraf Hizmet</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Yaklaşık Konum</strong></td>
+                <td>Genel coğrafi bölgeyi (ülke/şehir düzeyi) belirlemek için cihaz IP adresi</td>
+                <td>Reklam sunumu, yasal onay bölgesi tespiti, analitik ve sahtecilik önleme</td>
+                <td>Google AdMob ve Google UMP SDK</td>
+              </tr>
+              <tr>
+                <td><strong>Uygulama Etkinliği ve Etkileşimler</strong></td>
+                <td>Uygulama açılışları, reklam gösterimleri, dokunmalar ve ödüllü video tamamlamaları</td>
+                <td>Reklam ölçümü, ödül teslimi, geçersiz trafik ve sahtecilik önleme</td>
+                <td>Google AdMob</td>
+              </tr>
+              <tr>
+                <td><strong>Uygulama Bilgileri ve Tanı Verileri</strong></td>
+                <td>Çökme kayıtları, ANR tanıları, açılış süresi, donma oranı, enerji kullanımı, temel cihaz modeli ve işletim sistemi sürümü</td>
+                <td>Uygulama kararlılığı, hata giderme, SDK performansı ve güvenlik</td>
+                <td>Google Play ve Google Mobile Ads SDK</td>
+              </tr>
+              <tr>
+                <td><strong>Cihaz ve Diğer Tanımlayıcılar</strong></td>
+                <td>Android Reklam Kimliği (kullanıcı ayarları ve onayı izin verdiğinde) ve App Set ID</td>
+                <td>Reklamcılık (yalnızca Reklam Kimliği); reklam dışı analitik ve sahtecilik önleme (App Set ID)</td>
+                <td>Google AdMob / Google Play Hizmetleri</td>
+              </tr>
+              <tr>
+                <td><strong>Satın Alma ve Hak Kayıtları</strong></td>
+                <td>Sipariş doğrulama jetonları, ürün kimlikleri ve satın alma durumu (kart/banka verisi içermez)</td>
+                <td>İsteğe bağlı uygulama içi destek paketlerinin teslimi ve geri yüklenmesi</td>
+                <td>Google Play Billing</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>
+          <strong>App Set ID Taahhüdü:</strong> Google Play politikaları uyarınca BIG IF Studios, Android App Set ID değerini hiçbir zaman reklam kişiselleştirmesi veya reklam ölçümü amacıyla kalıcı cihaz tanımlayıcılarıyla ya da kişisel verilerle eşleştirmez.
+        </p>
+
+        <h2>4. Reklamlar (Google AdMob) ve Reklam Kontrolleriniz</h2>
+        <p>
+          <em>Brick &amp; Counter</em> <strong>hiçbir zorunlu araya giriş (interstitial) reklamı içermez</strong>. Yalnızca kendi tercihinizle izleyebileceğiniz isteğe bağlı ödüllü video reklamları sunmak için <strong>Google AdMob</strong> (Google LLC) kullanılır. Bölgenize, yaş uygunluğunuza, cihaz ayarlarınıza ve onay tercihlerinize bağlı olarak AdMob kişiselleştirilmiş veya kişiselleştirilmemiş reklamlar gösterebilir.
+        </p>
+        <p>
+          Google'ın iş ortağı uygulamalardan gelen verileri nasıl işlediği ve reklam kişiselleştirmesini nasıl kontrol edebileceğiniz hakkında ayrıntılı bilgi için:
+        </p>
+        <ul>
+          <li><a href="https://policies.google.com/privacy?hl=tr" target="_blank" rel="noopener noreferrer">Google Gizlilik Politikası</a></li>
+          <li><a href="https://policies.google.com/technologies/partner-sites?hl=tr" target="_blank" rel="noopener noreferrer">Google'ın Hizmetlerini Kullanan Sitelerden veya Uygulamalardan Gelen Bilgileri Kullanma Biçimi</a></li>
+          <li><a href="https://policies.google.com/technologies/ads?hl=tr" target="_blank" rel="noopener noreferrer">Google Reklam Teknolojileri ve Kontrolleri</a></li>
+          <li><a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">Google Reklam Merkezim</a> (Google hesabı reklam kişiselleştirme yönetimi)</li>
+          <li><a href="https://www.aboutads.info/" target="_blank" rel="noopener noreferrer">Digital Advertising Alliance (DAA) Reklam Tercihleri</a></li>
+        </ul>
+        <h3>Android Reklam Kimliğinizi Sıfırlama veya Silme</h3>
+        <p>
+          Android cihaz ayarlarınızdan reklam kimliğinizi dilediğiniz zaman sıfırlayabilir veya tamamen silebilirsiniz: <strong>Ayarlar &rarr; Gizlilik &rarr; Reklamlar</strong> (bazı cihazlarda <strong>Ayarlar &rarr; Google &rarr; Reklamlar</strong>) yolunu açarak <strong>Reklam kimliğini sıfırla</strong> veya <strong>Reklam kimliğini sil</strong> seçeneğini kullanın.
+        </p>
+
+        <h2>5. Onay Yönetimi (Google UMP SDK — AEA, Birleşik Krallık, İsviçre ve ABD Eyaletleri)</h2>
+        <p>
+          Avrupa Ekonomik Alanı (AEA), Birleşik Krallık, İsviçre ve ilgili ABD eyaletlerindeki oyuncular için <em>Brick &amp; Counter</em>, Google'ın <strong>User Messaging Platform (UMP) SDK</strong> çözümünü (IAB Europe Transparency &amp; Consent Framework kapsamında CMP ID #300 olarak kayıtlı) kullanır.
+        </p>
+        <ul>
+          <li><strong>Reklam İsteğinden Önce Onay:</strong> Yasal olarak gerekli olan bölgelerde uygulama, siz UMP ekranında gizlilik tercihinizi yapana kadar AdMob'dan reklam isteğinde bulunmaz.</li>
+          <li><strong>Onayı Dilediğiniz Zaman Değiştirme veya Geri Çekme:</strong> Oyun içindeki <strong>Ayarlar (Settings)</strong> menüsünden <strong>Privacy and cookie settings</strong> seçeneğini açarak onayınızı istediğiniz zaman inceleyebilir, değiştirebilir veya geri çekebilirsiniz. Onayın geri çekilmesi, geri çekilmeden önce gerçekleştirilen veri işlemenin hukuka uygunluğunu etkilemez.</li>
+        </ul>
+
+        <h2>6. Uygulama İçi Satın Alımlar (Google Play Billing)</h2>
+        <p>
+          <em>Brick &amp; Counter</em>, yalnızca <strong>Google Play Billing</strong> ve <strong>Google Payments</strong> üzerinden işlenen isteğe bağlı uygulama içi satın alımlar (örneğin destek paketleri) sunar. BIG IF Studios kart, banka hesabı veya fatura adresi bilgilerinizi hiçbir zaman almaz, görmez veya saklamaz; yalnızca dijital içerikleri açmak için anonim Google Play doğrulama jetonları alır.
+        </p>
+        <p>
+          Ödeme işlemleri <a href="https://payments.google.com/legaldocument?family=0.privacynotice&amp;hl=tr" target="_blank" rel="noopener noreferrer">Google Payments Gizlilik Bildirimi</a> ve <a href="https://play.google.com/intl/tr_tr/about/play-terms/" target="_blank" rel="noopener noreferrer">Google Play Hizmet Şartları</a> kapsamındadır. Sipariş geçmişinizi görüntülemek veya iade talep etmek için Google Play'de <em>Ödemeler ve abonelikler &rarr; Bütçe ve geçmiş</em> bölümünü kullanabilir ya da ürün teslimiyle ilgili destek için Google Play GPA işlem numaranızla <a href="mailto:bigifstudiosofficial@gmail.com">bigifstudiosofficial@gmail.com</a> adresine yazabilirsiniz.
+        </p>
+
+        <h2>7. Veri Saklama ve Silme</h2>
+        <ul>
+          <li><strong>Uygulama İçi Kullanıcı Hesabı Yoktur:</strong> <em>Brick &amp; Counter</em> hesap oluşturma gerektirmediği için kullanıcı hesabı veritabanı tutmayız.</li>
+          <li><strong>Yerel Oyun Verileri:</strong> Dükkân ilerlemeniz, açtığınız modeller ve tercihleriniz cihazınızda yerel olarak saklanır. Android Ayarları üzerinden uygulama verilerini temizleyerek veya oyunu kaldırarak tüm yerel verileri dilediğiniz zaman silebilirsiniz.</li>
+          <li><strong>Destek E-postaları ve Silme Talepleri:</strong> <a href="mailto:bigifstudiosofficial@gmail.com">bigifstudiosofficial@gmail.com</a> adresine gönderdiğiniz yazışmalar yalnızca talebinizi yanıtlamak ve yasal yükümlülükleri yerine getirmek için gerekli süre boyunca saklanır. Hakkınızda tutulan tüm bilgilerin silinmesini dilediğiniz zaman aynı adrese yazarak talep edebilirsiniz.</li>
+          <li><strong>Üçüncü Taraf Verileri:</strong> Google AdMob veya Google Play tarafından işlenen teknik veriler, Google'ın kendi saklama süreleri ve gizlilik politikaları uyarınca saklanır ve anonimleştirilir.</li>
+        </ul>
+
+        <h2>8. Bölgesel Gizlilik Haklarınız</h2>
+
+        <h3>Türkiye (6698 Sayılı KVKK)</h3>
+        <p>
+          Türkiye'de ikamet ediyorsanız, 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun (KVKK) 11. maddesi uyarınca kişisel verilerinizin işlenip işlenmediğini öğrenme, işlenmişse buna ilişkin bilgi talep etme, işlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme, yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri bilme, eksik veya yanlış işlenmişse düzeltilmesini isteme, mevzuat çerçevesinde silinmesini veya yok edilmesini talep etme ve işlenen verilerin münhasıran otomatik sistemler vasıtasıyla analiz edilmesi suretiyle aleyhinize bir sonucun ortaya çıkmasına itiraz etme haklarına sahipsiniz.
+        </p>
+
+        <h3>Avrupa Ekonomik Alanı (AEA), Birleşik Krallık ve İsviçre (GDPR / UK GDPR / FADP)</h3>
+        <p>
+          Avrupa, Birleşik Krallık veya İsviçre veri koruma mevzuatının uygulandığı durumlarda veri işleme; (a) <strong>açık rızanıza</strong> (UMP aracılığıyla kişiselleştirilmiş reklamlar ve zorunlu olmayan reklam tanımlayıcıları), (b) <strong>sözleşmenin ifasına</strong> (başlattığınız isteğe bağlı uygulama içi satın alımların teslimi) ve (c) <strong>meşru menfaatlere</strong> (uygulama çökme tanıları, güvenlik ve sahtecilik önleme) dayanır. Erişim, düzeltme, silme, işlemeyi kısıtlama, itiraz, veri taşınabilirliği, onayı oyun içi <strong>Privacy and cookie settings</strong> menüsünden geri çekme ve yerel veri koruma otoritesine başvurma haklarına sahipsiniz.
+        </p>
+
+        <h3>ABD Eyalet Gizlilik Yasaları ve Brezilya (LGPD)</h3>
+        <p>
+          Kaliforniya (CCPA/CPRA) ve diğer kapsamlı ABD eyalet gizlilik yasalarına tabi kullanıcılar ile Brezilya'daki (LGPD) kullanıcılar; işlenen veri kategorilerini öğrenme, erişim, düzeltme, silme ve hedefli reklamcılık kapsamındaki kişiselleştirilmiş reklam paylaşımından çıkma haklarına sahiptir. BIG IF Studios kişisel verileri para karşılığı satmaz; reklam kişiselleştirme tercihlerinizi oyun içi gizlilik ayarlarından, Android Reklam Kimliğinizi silerek veya <a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">Google Reklam Merkezim</a> üzerinden her zaman kapatabilirsiniz.
+        </p>
+
+        <h2>9. Çocukların Gizliliği</h2>
+        <p>
+          <em>Brick &amp; Counter</em> genel izleyici kitlesi için tasarlanmıştır ve 13 yaşın (veya bölgenizde geçerli dijital onay yaşının, örneğin AEA/BK'de 13–16 yaşın) altındaki çocuklara yönelik değildir. COPPA, UK Children's Code, GDPR ve Google Play Aile Politikaları kapsamında doğrulanabilir ebeveyn onayı olmaksızın çocuklardan bilerek kişisel veri toplamayız. Platform kuralları veya bölgesel yaş yasaları gerektirdiğinde, küçük olarak tanımlanan kullanıcılar için kişiselleştirilmiş reklam istekleri kısıtlanır.
+        </p>
+        <p>
+          Bir ebeveyn veya yasal vasi olarak çocuğunuzun bize (örneğin destek e-postası yoluyla) kişisel bilgi ilettiğini düşünüyorsanız, veriyi derhâl inceleyip silebilmemiz için lütfen <a href="mailto:bigifstudiosofficial@gmail.com">bigifstudiosofficial@gmail.com</a> adresinden bizimle iletişime geçin.
+        </p>
+
+        <h2>10. Veri Güvenliği ve Uluslararası Aktarımlar</h2>
+        <p>
+          <em>Brick &amp; Counter</em> içinde yer alan Google SDK'ları tarafından başlatılan tüm ağ iletişimleri aktarım sırasında modern TLS (HTTPS) protokolleriyle şifrelenir. Google küresel bir altyapı işlettiğinden, Google AdMob, UMP veya Google Play tarafından işlenen teknik veriler Standart Sözleşme Maddeleri ve tanınan yeterlilik çerçeveleri gibi yürürlükteki güvenceler kapsamında ikamet ettiğiniz ülke dışındaki sunucularda işlenebilir.
+        </p>
+
+        <h2>11. Bu Gizlilik Politikasındaki Değişiklikler</h2>
+        <p>
+          Oyun güncellemelerini, SDK değişikliklerini veya yasal gereklilikleri yansıtmak amacıyla bu Gizlilik Politikasını zaman zaman güncelleyebiliriz. Değişiklik yapıldığında sayfanın üst kısmındaki "Son Güncelleme Tarihi" güncellenir. Güncelleme sonrasında <em>Brick &amp; Counter</em>'ı kullanmaya devam etmeniz güncel politikadan haberdar olduğunuz anlamına gelir.
+        </p>
+
+        <h2>12. İletişim</h2>
+        <p>
+          Bu Gizlilik Politikası, veri haklarınız veya <em>Brick &amp; Counter</em> hakkında sorularınız için bize ulaşabilirsiniz:
+        </p>
+        <div class="contact-box">
+          <strong>BIG IF Studios</strong><br>
+          Oyun: Brick &amp; Counter (<code>com.bigifstudios.brickandcounter</code>)<br>
+          Gizlilik ve Destek E-postası: <a href="mailto:bigifstudiosofficial@gmail.com">bigifstudiosofficial@gmail.com</a><br>
+          Tüm gizlilik taleplerine 30 gün içinde yanıt vermeyi hedefliyoruz.
+        </div>
+      </section>
+    </article>
+
+    <footer>
+      &copy; 2026 BIG IF Studios. All rights reserved. / Tüm hakları saklıdır.
+    </footer>
+  </main>
+</body>
+</html>
